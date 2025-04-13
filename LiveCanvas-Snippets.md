@@ -7,7 +7,8 @@ Here is some code
 
 Loop example of services taxonomy
 
-`<section class="bg-light">
+```
+<section class="bg-light">
 	<div class="container py-3 py-lg-5">
 		<div class="row mb-5 text-center">
 			<div class="col mw-10 mx-auto">
@@ -50,4 +51,5 @@ Loop example of services taxonomy
 		</div>
 	</div>
 </section>
-`
+```
+
