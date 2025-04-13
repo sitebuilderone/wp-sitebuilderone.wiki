@@ -1,6 +1,13 @@
-Welcome to the wp-sitebuilderone wiki!
+# Loop examples
+
+Simply start with
+
 ```
-Here is some code
+<tangible class="live-refresh">
+<loop type="services" count="15" orderby="menu_order" order="asc">
+[code]
+</loop>
+</tangible>
 ```
 
 ## Services 
